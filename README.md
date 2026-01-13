@@ -1,41 +1,20 @@
 # AI-Mentor
-AI Mentor — Personal Assistant for Teens
+AI Mentor — Your Personal AI Coach for Teens
 
-AI Mentor is a smart AI assistant designed to help teenagers overcome laziness and procrastination, improve their studies, and develop social skills. It’s not just a chatbot but a real mentor and coach that motivates action, sets daily goals, and supports users on their path to success.
+AI Mentor is an intelligent AI assistant designed to help teenagers overcome procrastination, boost academic success, and improve social skills. More than a chatbot, it acts as a supportive mentor, motivating users to take action, set clear goals, and build positive habits.
 
-Key Features
+What It Does
 
-Helps break down big tasks into small, manageable steps
+Breaks down big tasks into manageable steps
 
-Provides concrete advice and micro-tasks to fight procrastination
+Gives practical advice and quick micro-tasks to beat procrastination
 
-Explains study topics in simple language
+Explains study topics in simple, clear language
 
-Supports social situations with communication tips and confidence-building
+Offers tips to build confidence and improve communication skills
 
-Daily check-ins and progress tracking
-
-Technologies
-
-Python and FastAPI for building the API
-
-Integration with OpenAI GPT-4 for generating responses
-
-Secure storage of API keys using .env files
-
-How to Run
-
-Create a .env file with your OpenAI key:
-OPENAI_API_KEY=your_key_here
-
-Install dependencies:
-pip install -r requirements.txt
-
-Run the server:
-uvicorn main:app --reload
-
-Send requests to the /ask endpoint with your questions
+Tracks progress and encourages daily reflection
 
 Why It Matters
 
-Many teenagers face challenges with motivation, studying, and socializing. AI Mentor helps not only to gain knowledge but also to change habits, build confidence, and become more effective. This project shows how technology can provide real-life value.
+Many teens struggle with motivation and focus. AI Mentor guides them to develop productive habits and gain confidence, making learning and personal growth easier and more engaging. This project shows how AI can make a real difference in young lives.
